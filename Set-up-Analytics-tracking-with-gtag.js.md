@@ -1,4 +1,3 @@
-# Set up Analytics tracking with gtag.js
 gtag.js is the web tagging library that works for Google's site measurement, conversion tracking, and remarketing products – giving you better control while making implementation easier. By using gtag.js, you will be able to benefit from the latest dynamic features and integrations as they become available.
 
 ## Basic instructions
