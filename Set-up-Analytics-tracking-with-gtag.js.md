@@ -3,8 +3,8 @@ gtag.js is the web tagging library that works for Google's site measurement, con
 
 ## Basic instructions
 1. If you have not already done so, [create a property in Google Analytics](https://support.google.com/analytics/answer/1042508 "Set up a property"). Create one Analytics property for each website you want to track. Creating a property generates a tracking ID, which you'll use in your gtag.js tracking code snippet.
-1. [Find your tracking ID](https://github.com/codebycody/CST/wiki/#find-your-tracking-id), as described below. You'll use this tracking ID in the tracking code snippet.
-1. Copy and paste the [gtag.js tracking code snippet](https://github.com/codebycody/CST/wiki/#tracking-code-snippet) to each web page you want to track. Add the tracking code snippet right after the opening `<head>` tag on each page.
+1. [Find your tracking ID](https://github.com/codebycody/CST/wiki/Set-up-Analytics-tracking-with-gtag.js#user-content-find-your-tracking-id), as described below. You'll use this tracking ID in the tracking code snippet.
+1. Copy and paste the [gtag.js tracking code snippet](https://github.com/codebycody/CST/wiki/Set-up-Analytics-tracking-with-gtag.js#tracking-code-snippet) to each web page you want to track. Add the tracking code snippet right after the opening `<head>` tag on each page.
 
 ### Find your tracking ID
 To find the tracking ID: 
