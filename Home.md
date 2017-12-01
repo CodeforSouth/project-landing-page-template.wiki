@@ -1,1 +1,1 @@
-Welcome to the CST wiki!
+Welcome to the project-landing-page-template wiki!
